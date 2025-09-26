@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="manifest" href="manifest.json">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PWA 11 Sep 2025</title>
+</head>
+<body>
+    <div id="contenido">
+
+    </div>
+    <div>
+        Prueba de ServiceWorker con cache
+        
+    </div>
+    
+    <script>
+    if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('sw.js')
+        .then(registration => {
+            console.log('ServiceWorker registrado con scope:', registration.scope);
+        })
+        .catch(err => {
+            console.error('Fallo al registrar ServiceWorker:', err);
+        });
+    }
+    </script>
+  
+</body>
+</html>
